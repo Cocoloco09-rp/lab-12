@@ -53,7 +53,7 @@ class Biblioteca:
         for libro in self.libro:
             if libro in seelf.libro:
                 disponible.append(libro)
-        return disponible
+        return disponible   
     
     def prestar_por_titulo(self, titulo)
         libro = self.buscar_por_titulo(titulo)
